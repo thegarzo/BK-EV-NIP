@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BK-Evolver"
+version: 1.0.0
+date-released: 2026-12-03
+license: GPL-3.0
+repository-code: "https://github.com/thegarzo/BK-EV-NIP"
+authors:
+  - family-names: "Garcia-Montero"
+    given-names: "Oscar"
+    orcid: "https://orcid.org/0000-0003-0409-1547"
+    affiliation: "Instituto de Física de Altas Enerxías, Universidade de Santiago de Compostela"
+keywords:
+  - SmallX
+  - CGC
+abstract: "The code evolves fundamental dipole of Wilson Lines up to running coupling."
