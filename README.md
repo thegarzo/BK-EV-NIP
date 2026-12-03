@@ -2,7 +2,7 @@
 Balitsky-Kovchegov evolution of impact-parameter-independent dipoles at LO, with running coupling
 (several prescriptions), as a function of rapidity Y and local thickness T.
 
-Please cite [XXX] when using this code.
+Please cite the Zenodo DOI [10.5281/zenodo.24796680] when using this code.
 
 ## Requisites
 
