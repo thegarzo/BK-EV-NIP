@@ -5,6 +5,7 @@ version: 1.0.0
 date-released: 2026-12-03
 license: GPL-3.0
 repository-code: "https://github.com/thegarzo/BK-EV-NIP"
+doi: 10.5281/zenodo.24796680
 authors:
   - family-names: "Garcia-Montero"
     given-names: "Oscar"
